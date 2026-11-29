@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "MACRO NATION — アステリア共和国",
+  "short_name": "MACRO NATION",
+  "description": "閣僚の提案から政策を選び、アステリア共和国の4年間を運営するシミュレーションゲーム。",
+  "lang": "ja",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f4ec",
+  "theme_color": "#173e38",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
